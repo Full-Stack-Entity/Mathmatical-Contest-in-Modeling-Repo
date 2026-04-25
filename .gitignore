@@ -1,0 +1,39 @@
+# Repository-local tool state
+.omx/
+.codex
+
+# Operating system and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# MATLAB temporary files and build artifacts
+*.asv
+*.autosave
+*.m~
+slprj/
+codegen/
+*.mex*
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Repository-specific large data
+**/protein&taxon_data.mat
+
+# Keep placeholder files when needed
+!.gitkeep
